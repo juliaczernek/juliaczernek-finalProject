@@ -1,0 +1,90 @@
+/* setting variables for colours in the app */
+:root{
+    --c-main : #1C4501;
+    --c-background : #F2F1ED;
+    --c-additional : #DAD7CD;
+    --c-details : #9D957B;
+    --c-text : #2C2921;
+}
+
+/* class utilities for flexbox */
+.flex{
+    display: flex;
+    flex-wrap: wrap;
+}
+.flex-column{
+    flex-direction: column;
+}
+.flex-row{
+    flex-direction: row;
+}
+.justify-between {
+  justify-content: space-between;
+}
+
+.justify-around {
+  justify-content: space-around;
+}
+
+.justify-center {
+  justify-content: center;
+}
+
+.align-center {
+  align-items: center;
+}
+
+.align-start {
+  align-items: flex-start;
+}
+
+.align-end {
+  align-items: flex-end;
+}
+
+.small-gap {
+  gap: var(--space-1);
+}
+
+/* class for the heading */
+.heading-style{
+    font-family: "Quicksand", sans-serif;
+    font-weight: 700; /*bold*/
+    font-style: normal; /*medium*/
+    font-size: 60px;
+    color: var(--c-text);
+}
+
+/* class for a text */
+.text-style{
+    font-family: "Quicksand", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 35px;
+    color: var(--c-text);
+}
+/* class for the line-height - parameters */
+.parameters{
+    line-height: 12px;
+}
+
+/* class for the line-height - values */
+.values{
+    line-height: 7px;
+}
+
+
+body{
+    background-color: var(--c-background);
+}
+
+h1{
+}
+
+#parameters{
+    line-height: 12px;
+}
+
+#values{
+    line-height: 7px;
+}
