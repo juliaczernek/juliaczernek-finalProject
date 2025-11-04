@@ -4,26 +4,67 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My plants - Peace Lily</title>
+
+    <script src="https://cdn.jsdelivr.net/gh/methio/adafruitIO-class@latest/index.js"></script>
+    <script src="script.js" defer></script>
+
     <link rel="stylesheet" href="style.css">
 
-    <!-- uploading the monserrat font -->
+    <!-- uploading the quicksand font -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
 
+
+
 </head>
 
-<body>
-    <main class="plant-page"
-    >
-        <h1 class="flex flex-column align-end heading-style">Peace Lily</h1>
-        <section id="text" class="flex flex-column align-end">
-            <p class="text-style parameters">All good!</p>
-            <p class="text-style parameters">Temperature</p>
-            <p class="text-style values">15%</p>
-            <p class="text-style parameters">Water</p>
-            <p class="text-style values">65%</p>
+<body class="flex justify-center align-center">
+    <main class="plant-page">
+        <div class="top-bar flex justify-between align-center">
+            <p class="time">11:30</p>
+            <div class = "icons flex align-center">
+                <i data-lucide="signal-high"></i>
+                <i data-lucide="wifi"></i>
+                <i data-lucide="battery"></i>
+            </div>
+        </div>
+
+        <button class="back-button flex align-center back-button-text-style custom-gap">
+            <i data-lucide="chevron-left"></i>
+            <span>My plants</span>
+            <i data-lucide="leaf"></i>
+        </button>
+
+        <h1 class="plant-name heading-style">Peace Lily</h1>
+
+        <section class="status text-style flex flex-column align-end">
+            <div class="row align-end custom-gap"><i data-lucide="circle-check"></i><span>All good!</span></div>
+            <div class="row align-end custom-gap"><i data-lucide="thermometer"></i><span>Temperature</span></div>
+            <div class="temperature-value" id="temperature-value">°C</div>
+            <div class="row align-end custom-gap"><i data-lucide="droplets"></i><span>Water</span></div>
+            <div class="water-value" id="water-value">%</div>
         </section>
+
+
+        <div class = "plant-image">
+            <img src="assets/peace lily.png" alt="Peace Lily">
+        </div>
+
+
+        <div class="bottom-section"></div>
+
+        <button class="settings-button flex justify-center align-center small-gap settings-button-text-style">
+            <i data-lucide="settings"></i>
+             <span>Settings</span>
+        </button>
+        
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+    
     </main>
 </body>
 </html>
