@@ -1,5 +1,5 @@
 document.addEventListener("DOMContentLoaded", function(){
-    const IO = new AdafruitIO("julia_czernek", "aio_NFKf97copCFTD9ptjNZfNLNFljCE");
+    const IO = new AdafruitIO("user", "key");
 
     const temperature = "temperature";
     const temperatureValue = document.getElementById("temperature-value");
@@ -20,8 +20,9 @@ document.addEventListener("DOMContentLoaded", function(){
             if (Array.isArray(json)&&json.length>0){
                 let latest=json[0];
                 let tValue=latest.value;
-                // the value was processed as a string
+                // I had an error here because the value was processed as a string and I missed that - it was resolved using claude
                 currentTemp = parseFloat(tValue);
+                // also here I found better solution with claude to display only two digits after coma than I found using a website with java's syntax
                 temperatureValue.textContent=`${parseFloat(tValue).toFixed(2)} °C`;
                 updateStatus();
             }else{
@@ -79,6 +80,8 @@ document.addEventListener("DOMContentLoaded", function(){
         const minLight = 200;
         const maxLight = 1000;
 
+        // in the code below I used claude only to find a command that would allow me to set an icon - .setAttribute. 
+        // I was looking for an equivalent of .textContent for icons
         if (currentTemp !== null && currentWater !== null && currentLight !== null) {
             if (currentWater < minWater){
                 statusIcon.setAttribute("data-lucide", "droplet");

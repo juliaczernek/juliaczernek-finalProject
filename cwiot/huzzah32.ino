@@ -1,3 +1,8 @@
+
+// the only way I used claude for this code was to resolve an error that I could not catch myself.
+// The error was about not defined variables. I misspelled the variable's name and the digital feed's name 
+// and claude helped me to notice that.
+
 #include "config.h"
 
 #include <DHT.h>
@@ -24,13 +29,11 @@ AdafruitIO_Feed *light = io.feed("light");
 
 
 void setup() {
-  // humidity sensor:
-  // Start serial communication
+
   Serial.begin(115200);
   // Start dht component
   dht.begin();
 
-  // light sensor:
   pinMode(LIGHT_PIN, INPUT);
   while(! Serial);
   
@@ -42,12 +45,11 @@ void setup() {
   water->onMessage(handleMessage);
   light->onMessage(handleMessage);
 
-  // wait for a connection
   while(io.status() < AIO_CONNECTED) {
     Serial.print(".");
     delay(500);
   }
-  // we are connected
+  
   Serial.println();
   Serial.println(io.statusText());
 

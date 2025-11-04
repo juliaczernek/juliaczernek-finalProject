@@ -45,7 +45,7 @@
     color: var(--c-text);
 }
 
-/* class for a text */
+/* class for a normal text */
 .text-style{
     font-family: "Quicksand", sans-serif;
     font-weight: 500;
@@ -54,6 +54,7 @@
     color: var(--c-text);
 }
 
+/* class for the back button text */
 .back-button-text-style{
   font-family: "Quicksand", sans-serif;
   font-weight: 500;
@@ -62,6 +63,7 @@
   color: var(--c-details);
 }
 
+/* class for the settings button text */
 .settings-button-text-style{
   font-family: "Quicksand", sans-serif;
   font-weight: 500;
@@ -76,12 +78,15 @@ body{
   background-color: var(--c-background);
 }
 
+/* I had troubles with the fact that particular sections of the app would not move the way I wanted 
+so I applied claude's suggestion and started using "position"  */
+
 .plant-page{
   position:relative;
   width: 430px;
   height: 932px;
   background-color: var(--c-background);
-  /* ukrywa elementy które wychodzą poza stronę: */
+  /* suggestion from claude to deal with the image coming out of the body  */
   overflow: hidden;
 }
 
@@ -124,6 +129,7 @@ body{
   width: 13px;
   height: 13px;
 }
+
 .back-button span{
   line-height: 21px;
 }

@@ -1,5 +1,5 @@
-#define IO_USERNAME  "julia_czernek"
-#define IO_KEY       "aio_vZIu27sjRJqrPq1Iq8teRxnKTz4z"
+#define IO_USERNAME  "user"
+#define IO_KEY       "key"
 
 #define WIFI_SSID "iPhone (Julia)"
 #define WIFI_PASS "MVCG-tLa"
