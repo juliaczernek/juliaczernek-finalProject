@@ -1,5 +1,5 @@
 document.addEventListener("DOMContentLoaded", function(){
-    const IO = new AdafruitIO("julia_czernek", "aio_PgSw93mg6vjJ3pZ6XzqNNBmb7LvH");
+    const IO = new AdafruitIO("username", "key");
 
     const temperature = "temperature";
     const temperatureValue = document.getElementById("temperature-value");
