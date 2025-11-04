@@ -117,6 +117,7 @@ body{
   background: transparent;
   padding: 0 10px;
   gap: 8px;
+  cursor: pointer;
 }
 
 .back-button i{
@@ -213,6 +214,7 @@ body{
   margin-right: auto;
   z-index: 3;
   color: var(--c-additional);
+  cursor: pointer;
 }
 
 .settings-button i{
